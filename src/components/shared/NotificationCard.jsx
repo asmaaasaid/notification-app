@@ -10,39 +10,6 @@ export const NotificationCard = ({notification}) => {
 
     
   return (
-    //  <div
-    //   className={cn(
-    //     "flex bg-white shadow gap-4 p-4 rounded-lg mb-3 ",
-    //     !notification.isRead && "bg-blue-50"
-    //   )}
-    // >
-    //   {/* avatar */}
-    //   <img
-    //     src={notification.avatar}
-    //     alt="user"
-    //     className="w-10 h-10 rounded-full"
-    //   />
-
-    //   {/* content */}
-    //   <div className="flex-1">
-    //     <p className="text-sm">
-    //       <span className="font-bold">
-    //         {notification.name}
-    //       </span>{" "}
-    //       {notification.action}
-          
-    //       {/* unread dot */}
-    //       {!notification.isRead && (
-    //         <span className="inline-block w-2 h-2 bg-red-500 rounded-full ml-2"></span>
-    //       )}
-    //     </p>
-
-    //     {/* time */}
-    //     <p className="text-gray-400 text-xs mt-1">
-    //       {notification.time}
-    //     </p>
-    //   </div>
-    // </div>
      <Card
       className={cn(
         "mb-3",
