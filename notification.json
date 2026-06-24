@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Mark Webber",
+    "action": "reacted to your post",
+    "target": "My first tournament today!",
+    "time": "1m ago",
+    "avatar": "https://i.pravatar.cc/150?img=1",
+    "isRead": false
+  },
+  {
+    "id": 2,
+    "name": "Angela Gray",
+    "action": "followed you",
+    "time": "5m ago",
+    "avatar": "https://i.pravatar.cc/150?img=2",
+    "isRead": false
+  },
+  {
+    "id": 3,
+    "name": "Jacob Thompson",
+    "action": "has joined your group",
+    "target": "Chess Club",
+    "time": "1 day ago",
+    "avatar": "https://i.pravatar.cc/150?img=3",
+    "isRead": false
+  },
+  {
+    "id": 4,
+    "name": "Rizky Hasanuddin",
+    "action": "sent you a private message",
+    "time": "5 days ago",
+    "message": "Hello! Thanks for setting up the Chess Club. I’ve been a member for a few weeks now and I’m already having lots of fun.",
+    "avatar": "https://i.pravatar.cc/150?img=4",
+    "isRead": true
+  },
+  {
+    "id": 5,
+    "name": "Kimberly Smith",
+    "action": "commented on your picture",
+    "time": "1 week ago",
+    "image": "https://picsum.photos/100",
+    "avatar": "https://i.pravatar.cc/150?img=5",
+    "isRead": true
+  },
+  {
+    "id": 6,
+    "name": "Nathan Peterson",
+    "action": "reacted to your post",
+    "target": "5 end-game strategies to increase your win rate",
+    "time": "2 weeks ago",
+    "avatar": "https://i.pravatar.cc/150?img=6",
+    "isRead": true
+  },
+  {
+    "id": 7,
+    "name": "Anna Kim",
+    "action": "followed you",
+    "time": "2 weeks ago",
+    "avatar": "https://i.pravatar.cc/150?img=7",
+    "isRead": true
+  },
+  {
+    "id": 8,
+    "name": "John Doe",
+    "action": "liked your photo",
+    "time": "3 weeks ago",
+    "image": "https://picsum.photos/101",
+    "avatar": "https://i.pravatar.cc/150?img=8",
+    "isRead": false
+  },
+  {
+    "id": 9,
+    "name": "Sarah Wilson",
+    "action": "joined your group",
+    "target": "Frontend Developers",
+    "time": "1 month ago",
+    "avatar": "https://i.pravatar.cc/150?img=9",
+    "isRead": true
+  },
+  {
+    "id": 10,
+    "name": "David Lee",
+    "action": "sent you a message",
+    "message": "Hey, are you available for a quick chat?",
+    "time": "1 month ago",
+    "avatar": "https://i.pravatar.cc/150?img=10",
+    "isRead": true
+  }
+]
